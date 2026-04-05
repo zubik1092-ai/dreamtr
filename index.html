@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dream Travel</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h2 class="logo">Dream Travel</h2>
+  <nav>
+    <a href="#destinations">Destinations</a>
+    <a href="#packages">Packages</a>
+    <a href="#booking">Book</a>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="https://cdn.coverr.co/videos/coverr-aerial-view-of-a-tropical-beach-1573/1080p.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>Luxury Travel Experience</h1>
+    <p>Explore the world with comfort & style</p>
+    <button onclick="scrollToDest()">Explore</button>
+  </div>
+
+</section>
+
+<!-- DESTINATIONS -->
+<section id="destinations">
+  <h2>Top Destinations</h2>
+
+  <div class="cards-container">
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/325193/pexels-photo-325193.jpeg">
+      <h3>Mumbai</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/3581916/pexels-photo-3581916.jpeg">
+      <h3>Jaipur</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg">
+      <h3>Goa</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg">
+      <h3>Manali</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/460672/pexels-photo-460672.jpeg">
+      <h3>Delhi</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/1619317/pexels-photo-1619317.jpeg">
+      <h3>Kerala</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/247469/pexels-photo-247469.jpeg">
+      <h3>Bali</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/1586298/pexels-photo-1586298.jpeg">
+      <h3>Kashmir</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/2409953/pexels-photo-2409953.jpeg">
+      <h3>Ajmer</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/338515/pexels-photo-338515.jpeg">
+      <h3>Agra</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages">
+  <h2>Luxury Packages</h2>
+
+  <div class="cards-container">
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg">
+      <h3>Goa Luxury</h3>
+      <p>3 Days • ₹15,000</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/417074/pexels-photo-417074.jpeg">
+      <h3>Manali Snow</h3>
+      <p>4 Days • ₹12,000</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/1619317/pexels-photo-1619317.jpeg">
+      <h3>Kerala Retreat</h3>
+      <p>5 Days • ₹18,000</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY US -->
+<section>
+  <h2>Why Choose Us</h2>
+  <p>✔ Trusted Travel Experts</p>
+  <p>✔ 24/7 Support</p>
+  <p>✔ Affordable Luxury</p>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <h2>Book Your Dream Journey</h2>
+
+  <form onsubmit="showAlert(event)">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="tel" name="phone" placeholder="Phone Number" pattern="[0-9]{10}" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <button type="submit">Submit</button>
+  </form>
+
+  <p>📧 dreamexplore18@gmail.com</p>
+  <p>📞 +91 8087858636</p>
+
+  <a href="https://wa.me/918087858636" target="_blank">
+    <button>Chat on WhatsApp</button>
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Dream Travel</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
